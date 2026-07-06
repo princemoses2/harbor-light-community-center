@@ -1,0 +1,108 @@
+.style-section .navbar {
+    background-color: blue;
+    padding: 15px;
+}
+
+.style-section .navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.style-section .navbar li {
+    display: inline;
+}
+
+.style-section .navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    padding: 8px 12px;
+}
+
+.style-section .navbar a:hover {
+    background-color: black;
+    border-radius: 5px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main content */
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Each section */
+section {
+    background-color: white;
+    border: 2px solid #4682b4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Section headings */
+h2 {
+    color: #003366;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+    color: #333;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Event name */
+strong {
+    color: darkblue;
+    font-size: 18px;
+}
+
+/* Hover effect for sections */
+section:hover {
+    background-color: #e6f2ff;
+}
+.home-button {
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    font-size: 16px;
+     margin-bottom: 15px;
+
+}
+
+.home-button:hover {
+    background-color: darkblue;
+}
+main {
+    min-height: 800px;
+}
+h1  {
+    color: #003366;
+    text-align: center;
+    margin-bottom: 15px;
+}
+footer {
+    background-color: white;
+    border: 2px solid #4682b4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;}
+    p {
+        text-align: center;
+    }
